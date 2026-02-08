@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Valentine’s Day ❤️</title>
+
+<style>
+  body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    font-family: Arial, sans-serif;
+  }
+
+  .card {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    color: #fff;
+  }
+
+  h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: 18px;
+  }
+
+  button {
+    padding: 12px 25px;
+    font-size: 18px;
+    margin: 15px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+  }
+
+  .yes {
+    background: #ff2e63;
+    color: white;
+  }
+
+  .no {
+    background: #333;
+    color: white;
+  }
+
+  #message, #message2 {
+    display: none;
+    margin-top: 25px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Happy Valentine’s Day ❤️</h1>
+  <p>Will you be my Valentine?</p>
+
+  <button class="yes" onclick="yesClicked()">Yes 💕</button>
+  <button class="no" onclick="noClicked()">No 🙈</button>
+
+  <div id="message">I love you forever, Nivi ❤️</div>
+  <div id="message2">Even if you say no, I love you forever ❤️</div>
+</div>
+
+<script>
+  function yesClicked() {
+    document.getElementById("message").style.display = "block";
+    document.getElementById("message2").style.display = "none";
+  }
+
+  function noClicked() {
+    document.getElementById("message2").style.display = "block";
+    document.getElementById("message").style.display = "none";
+  }
+</script>
+
+</body>
+</html>
