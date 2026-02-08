@@ -5,17 +5,13 @@
 <title>Happy Valentine’s Day ❤️</title>
 
 <style>
-  <audio id="bgMusic" autoplay loop>
-  <source src="song.mp3" type="audio/mpeg">
-  Your browser does not support audio.
-</audio>
   body {
     height: 100vh;
     margin: 0;
     display: flex;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
     font-family: Arial, sans-serif;
   }
 
@@ -25,11 +21,12 @@
     border-radius: 20px;
     text-align: center;
     box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-    color: #fff;
+    color: white;
+    max-width: 420px;
   }
 
   h1 {
-    font-size: 36px;
+    font-size: 34px;
     margin-bottom: 10px;
   }
 
@@ -38,7 +35,7 @@
   }
 
   button {
-    padding: 12px 25px;
+    padding: 12px 26px;
     font-size: 18px;
     margin: 15px;
     border-radius: 30px;
@@ -59,7 +56,7 @@
   #message, #message2 {
     display: none;
     margin-top: 25px;
-    font-size: 24px;
+    font-size: 22px;
     font-weight: bold;
   }
 </style>
@@ -78,18 +75,23 @@
   <div id="message2">Even if you say no, I love you forever ❤️</div>
 </div>
 
+<audio id="bgMusic" loop>
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
 <script>
   function yesClicked() {
     document.getElementById("message").style.display = "block";
     document.getElementById("message2").style.display = "none";
+    document.getElementById("bgMusic").play();
   }
 
   function noClicked() {
     document.getElementById("message2").style.display = "block";
     document.getElementById("message").style.display = "none";
+    document.getElementById("bgMusic").play();
   }
 </script>
 
 </body>
 </html>
-
